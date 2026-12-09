@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17171c" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="HALO">
+  <meta name="description" content="빛을 따라 음악을 발견하고, 이해하고, 연결하세요.">
+  <title>HALO</title>
+  <link rel="preconnect" href="https://is1-ssl.mzstatic.com" crossorigin>
+  <link rel="preconnect" href="https://audio-ssl.itunes.apple.com" crossorigin>
+  <link rel="stylesheet" href="halo.css">
+  <!-- Microsoft Clarity (project zbr5ir2txl). Custom events only (no song or user data); see README_KO.md. -->
+  <script>
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', 'zbr5ir2txl');
+  </script>
+</head>
+<body>
+
+  <div id="app" class="app">
+    <header class="topbar">
+      <button class="wordmark" id="logoBtn" type="button" aria-label="HALO 홈">HALO</button>
+      <button class="guide-btn" id="mapGuideBtn" type="button" aria-label="HALO 안내 및 빛 색의 의미" data-action="open-map-guide" hidden>ⓘ</button>
+    </header>
+    <main id="main"></main>
+    <nav class="tabbar" id="bottomNav" aria-label="주요 메뉴" hidden>
+      <button type="button" class="tabbar__btn is-active" data-tab="map">빛</button>
+      <button type="button" class="tabbar__btn" data-tab="search" aria-label="음악 검색">검색</button>
+      <button type="button" class="tabbar__btn" data-tab="genre" aria-label="장르 탐색">장르</button>
+      <button type="button" class="tabbar__btn" data-tab="archive" aria-label="보관함">보관함</button>
+    </nav>
+  </div>
+  <div id="sheetRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <audio id="audioPlayer" preload="none" playsinline></audio>
+
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="core.js"></script>
+  <script src="tracks.js"></script>
+  <script src="store.js"></script>
+  <script src="catalog.js"></script>
+  <script src="taste.js"></script>
+  <script src="live.js"></script>
+  <script src="community.js"></script>
+  <script src="player.js"></script>
+  <script src="ui.js"></script>
+  <script src="view-setup.js"></script>
+  <script src="view-map.js"></script>
+  <script src="view-music.js"></script>
+  <script src="view-genre.js"></script>
+  <script src="view-archive.js"></script>
+  <script src="view-daily.js"></script>
+  <script src="helper.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
